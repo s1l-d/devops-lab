@@ -1,1 +1,2 @@
 hostname Cisco-Router-1
+interface GigabitErthernet0/0/1
