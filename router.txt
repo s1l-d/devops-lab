@@ -6,3 +6,4 @@ test branch
 int GigabitErthernet0/0/0
 
 изменения для тестов fetch
+новая строка для теста
