@@ -1,4 +1,4 @@
-hostname Cisco-Router-MAIN
+hostname Cisco-Router-COLLEAGUE
 interface GigabitErthernet0/0/1
 vlan 10
 security-level high
