@@ -5,3 +5,4 @@ security-level high
 test branch
 int GigabitErthernet0/0/0
 
+изменения для тестов fetch
