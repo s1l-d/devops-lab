@@ -1,4 +1,4 @@
-hostname Cisco-Router-MAIN
+hostname Cisco-Router-main
 interface GigabitErthernet0/0/1
 vlan 10
 security-level high
