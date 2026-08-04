@@ -8,3 +8,6 @@ int GigabitErthernet0/0/0
 изменения для тестов fetch
 новая строка для теста
 main коммит
+незаконченная работа
+еще измененияч
+monitoring enable
